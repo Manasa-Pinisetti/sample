@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <img src="https://via.placeholder.com/120" alt="Profile">
+        <h2>John Doe</h2>
+        <p>Web Developer</p>
+    </div>
+</body>
+</html>
